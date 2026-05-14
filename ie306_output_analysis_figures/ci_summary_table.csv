@@ -1,0 +1,15 @@
+Metric,Unit,n,Mean,Std. Dev.,Std. Error,95% Half-Width,95% CI Lower,95% CI Upper,Min,Max
+Created customers,customers,20,282.15,17.098,3.823,8.002,274.148,290.152,258.0,315.0
+Completed / exited customers,customers,20,277.85,16.624,3.717,7.78,270.07,285.63,251.0,310.0
+Average time in system,minutes,20,36.523,3.351,0.749,1.568,34.955,38.091,31.935,45.803
+Maximum time in system,minutes,20,67.57,10.58,2.366,4.952,62.618,72.521,51.322,85.603
+Average number in system,customers,20,7.418,0.991,0.222,0.464,6.955,7.882,6.233,10.348
+Maximum number in system,customers,20,42.25,9.867,2.206,4.618,37.632,46.868,29.0,66.0
+Average order-taking queue length,customers,20,0.141,0.068,0.015,0.032,0.11,0.173,0.067,0.297
+Average table-service queue length,customers,20,1.045,0.658,0.147,0.308,0.737,1.353,0.258,3.017
+Maximum table-service queue length,customers,20,17.95,7.571,1.693,3.543,14.407,21.493,6.0,36.0
+Average order-taking wait,minutes,20,0.683,0.303,0.068,0.142,0.541,0.824,0.329,1.328
+Average table-service wait,minutes,20,5.366,3.06,0.684,1.432,3.933,6.798,1.396,13.831
+Staff busy time,%,20,40.717,1.315,0.294,0.615,40.102,41.332,38.437,42.878
+Seats busy time,%,20,48.32,1.367,0.306,0.64,47.68,48.96,46.178,51.303
+TableService scheduled utilization,%,20,21.515,1.38,0.308,0.646,20.869,22.16,19.522,24.636

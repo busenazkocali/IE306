@@ -1,0 +1,9 @@
+Input variable,Estimator / fitted parameter,Final value,Simio expression
+Arrival rate at hour h,lambda_h = monthly_total_h / 28,See hourly rate table,Rate Table
+Interarrival time at hour h,mean_h = 60 / lambda_h minutes,See hourly mean IAT table,Time-varying Source rate
+Order taking time,fixed observed duration,1 minute,1 Minute
+Normal service time,"Uniform(a,b), a=4, b=6","Uniform(4,6)","Random.Uniform(4,6) Minutes"
+Peak service time,"Uniform(a,b), a=10, b=12","Uniform(10,12)","Random.Uniform(10,12) Minutes"
+Table occupancy time,"Uniform(a,b), a=20, b=30","Uniform(20,30)","Random.Uniform(20,30) Minutes"
+Dine-in routing,sample proportion,0.94,Probability = 0.94
+Takeaway routing,sample proportion,0.06,Probability = 0.06

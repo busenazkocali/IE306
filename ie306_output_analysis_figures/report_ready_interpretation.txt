@@ -1,0 +1,15 @@
+
+Simulation output analysis was conducted using 20 independent replications of the terminating daily restaurant model.
+The model generated an average of 282.15 customers per day with a 95% CI of [274.15, 290.15].
+The average number of completed/exited customers was 277.85 with a 95% CI of [270.07, 285.63].
+The average time in system was 36.52 minutes with a 95% CI of [34.96, 38.09].
+
+The main congestion point is TableService: its average queue length was 1.04 customers, which is higher than the order-taking and takeaway queues.
+This is operationally reasonable because most customers follow the dine-in route and table-service times are longer during peak hours.
+Staff busy time averaged 40.72%, while seats were busy 48.32% of the time.
+These utilization levels indicate that the model is not overloaded throughout the day, but local congestion can still occur during peak arrival hours.
+
+For validation, the expected daily arrival volume from the hourly rate table is 288.04 customers.
+The simulated mean number of created customers is 282.15, corresponding to a relative error of -2.04%.
+The simulated routing proportions are 0.935 for dine-in and 0.065 for takeaway, close to the intended 0.94 / 0.06 split.
+Overall, the model is considered credible for comparing operational improvement scenarios, while the limited amount of direct observed validation data should be noted as a limitation.

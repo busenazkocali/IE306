@@ -1,0 +1,13 @@
+Hour,Rate_per_hour,Mean_IAT_min,Period,Simio_Input
+11:00,1.25,48.0,Normal/Off-peak,1.25 arrivals/hour
+12:00,10.0,6.0,Normal/Off-peak,10.0 arrivals/hour
+13:00,18.14,3.3076074972436604,Normal/Off-peak,18.14 arrivals/hour
+14:00,2026.0,0.029615004935834157,Normal/Off-peak,2026.0 arrivals/hour
+15:00,25.36,2.365930599369085,Normal/Off-peak,25.36 arrivals/hour
+16:00,2026.0,0.029615004935834157,Normal/Off-peak,2026.0 arrivals/hour
+17:00,42.93,1.397624039133473,Peak,42.93 arrivals/hour
+18:00,44.07,1.3614703880190606,Peak,44.07 arrivals/hour
+19:00,43.25,1.3872832369942196,Peak,43.25 arrivals/hour
+20:00,27.5,2.1818181818181817,Normal/Off-peak,27.5 arrivals/hour
+21:00,19.5,3.076923076923077,Normal/Off-peak,19.5 arrivals/hour
+22:00,8.82,6.802721088435374,Normal/Off-peak,8.82 arrivals/hour

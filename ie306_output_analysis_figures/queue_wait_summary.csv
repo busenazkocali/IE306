@@ -1,0 +1,10 @@
+Metric,Unit,n,Mean,Std. Dev.,Std. Error,95% Half-Width,95% CI Lower,95% CI Upper,Min,Max
+OrderTaking input queue - average length,customers,20,0.141,0.068,0.015,0.032,0.11,0.173,0.067,0.297
+OrderTaking input queue - maximum length,customers,20,5.6,2.037,0.455,0.953,4.647,6.553,3.0,10.0
+TableService input queue - average length,customers,20,1.045,0.658,0.147,0.308,0.737,1.353,0.258,3.017
+TableService input queue - maximum length,customers,20,17.95,7.571,1.693,3.543,14.407,21.493,6.0,36.0
+TakeawayService input queue - average length,customers,20,0.013,0.008,0.002,0.004,0.009,0.017,0.003,0.035
+TakeawayService input queue - maximum length,customers,20,1.4,0.681,0.152,0.319,1.081,1.719,1.0,3.0
+OrderTaking input queue - average wait,minutes,20,0.683,0.303,0.068,0.142,0.541,0.824,0.329,1.328
+TableService input queue - average wait,minutes,20,5.366,3.06,0.684,1.432,3.933,6.798,1.396,13.831
+TakeawayService input queue - average wait,minutes,20,0.926,0.454,0.102,0.212,0.714,1.139,0.217,1.952

@@ -1,0 +1,10 @@
+Input component,Collected/processed value,Modeling role
+Arrival process,"Hourly rate table, 11:00–22:00",CustomerSource arrival rate
+Order taking duration,1 minute,OrderTaking processing time
+Normal service duration,4–6 minutes,TableService normal hours processing time
+Peak service duration,10–12 minutes,TableService peak hours processing time
+Table occupancy duration,20–30 minutes,TableStay delay / occupancy
+Routing to dine-in,0.94,Decide node probability
+Routing to takeaway,0.06,Decide node probability
+Seating capacity,37 seats,Seats resource capacity
+Staff capacity,1–6 staff by schedule,Staff resource work schedule

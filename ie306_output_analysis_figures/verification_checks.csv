@@ -1,0 +1,8 @@
+Verification item,Expected / rule,Observed,Status
+Replications executed,n = 20 independent experiment replications,20,PASS
+Source to order-taking flow,Created customers should enter OrderTaking,"Mean Created=282.15, Mean OrderEntered=282.15",PASS
+Post-order routing conservation,"OrderEntered = TableServiceEntered + TakeawayServiceEntered, except entities still inside the system at run end",Mean routing difference=0.20; mean remaining at end=4.30,PASS
+Staff capacity limit,Staff units utilized should not exceed maximum scheduled staff (=6),Max observed=6,PASS
+Seat capacity limit,Seat units utilized should not exceed 37 seats,Max observed=34,PASS
+TableService capacity limit,TableService units utilized should not exceed capacity 6,Max observed=6,PASS
+TakeawayService capacity limit,TakeawayService units utilized should not exceed capacity 6,Max observed=4,PASS

@@ -1,0 +1,4 @@
+Distribution,Parameters,K-S statistic,K-S p-value,Chi-square statistic,Chi-square p-value,K-S decision,Chi-square decision
+Uniform,"10, 2",0.047669451269392704,0.19945929566349163,10.76,0.29251915982871046,Accept,Accept
+Normal,"10.97, 0.5616",0.05128630338530832,0.13917133331412546,18.52,0.029598065161875464,Accept,Reject
+Triangular,"0.9706, 9.488, 2.524",0.17034298229021294,3.737806251117373e-13,64.8,1.5778967021873314e-10,Reject,Reject

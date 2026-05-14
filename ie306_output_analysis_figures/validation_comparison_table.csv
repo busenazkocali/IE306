@@ -1,0 +1,5 @@
+Validation metric,Real/input system value,Model estimate,Unit,Relative error (%),Interpretation
+Daily customer arrivals,288.04,282.15,customers/day,-2.045,Checks whether the Simio source/rate table reproduces the intended daily arrival volume.
+Dine-in routing probability,0.94,0.935,proportion,-0.497,Checks whether the routing split sends approximately 94% of customers to table service.
+Takeaway routing probability,0.06,0.065,proportion,7.781,Checks whether the routing split sends approximately 6% of customers to takeaway service.
+Completed/exited customers,288.04,277.85,customers/day,-3.538,"For a finite daily run, completed customers may be slightly lower than arrivals because some customers can remain in the system at closing."

@@ -1,0 +1,9 @@
+System component,Collected evidence,Selected input model,Why selected,Simio implementation
+Customer arrivals,Hourly demand varies from 1.25 to 44.07 arrivals/hour,Non-homogeneous Poisson process via hourly rate table,Strong nonstationarity; separate hourly rates avoid pooling different arrival regimes,Source with Rate Table; rates in arrivals/hour
+Order taking,Approximately 1 minute per customer,"Constant or Normal(1.0, 0.10) clipped to positive range",Very low variability and short activity; fixed value is acceptable for simplicity,Processing time = 1 Minute
+Normal-hour food service,Observed range 4–6 minutes,"Uniform(4, 6) minutes",Only min-max bounds available; Uniform is transparent and conservative,"Random.Uniform(4,6) Minutes"
+Peak-hour food service,Observed range 10–12 minutes during peak,"Uniform(10, 12) minutes",Peak congestion increases service duration; modeled separately from normal hours,"If hour in 17–19, Random.Uniform(10,12) Minutes"
+Table occupancy,Observed range 20–30 minutes,"Uniform(20, 30) minutes",Observed bounded range; no evidence for skewed long tail in available data,"Random.Uniform(20,30) Minutes"
+Routing after service,"Dine-in = 0.94, Takeaway = 0.06",Bernoulli split,Directly represents observed proportions,Decide node / link weights: 0.94 and 0.06
+Staffing,1–6 active staff depending on hour,Time-dependent resource capacity schedule,Capacity changes by shift and should not be averaged over the day,Table-based Work Schedule assigned to Staff resource
+Seating,"14 double tables, 1 triple table, 1 six-person table = 37 seats",Finite Seats resource capacity = 37,Physical capacity constraint,Seats resource capacity = 37

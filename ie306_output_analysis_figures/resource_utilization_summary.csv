@@ -1,0 +1,8 @@
+Metric,Unit,n,Mean,Std. Dev.,Std. Error,95% Half-Width,95% CI Lower,95% CI Upper,Min,Max
+Staff busy time,%,20,40.717,1.315,0.294,0.615,40.102,41.332,38.437,42.878
+Seats busy time,%,20,48.32,1.367,0.306,0.64,47.68,48.96,46.178,51.303
+Staff scheduled utilization,%,20,62.055,3.066,0.686,1.435,60.619,63.49,57.821,68.8
+Seats scheduled utilization,%,20,12.756,0.757,0.169,0.354,12.402,13.11,11.644,14.588
+OrderTaking scheduled utilization,%,20,20.448,1.263,0.282,0.591,19.857,21.039,18.685,22.936
+TableService scheduled utilization,%,20,21.515,1.38,0.308,0.646,20.869,22.16,19.522,24.636
+TakeawayService scheduled utilization,%,20,1.329,0.402,0.09,0.188,1.141,1.517,0.719,2.172

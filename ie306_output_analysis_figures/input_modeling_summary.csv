@@ -1,0 +1,7 @@
+Input component,Modeling choice,Parameterization,Reason
+Customer arrivals,Non-homogeneous Poisson process / hourly rate table,Different mean arrivals per hour between 11:00 and 23:00,Arrival process is time-dependent; pooling all hours would create a mixture.
+Order-taking duration,Approximately Normal / fixed near 1 minute,Mean ≈ 1 minute,Short and stable activity; low variability compared with service and table occupancy.
+Service time - normal hours,Uniform,"Uniform(4, 6) minutes",Observed/assumed bounded range during non-peak periods.
+Service time - peak hours,Uniform,"Uniform(10, 12) minutes",Service is slower in peak periods due to congestion and operational pressure.
+Table occupancy duration,Uniform,"Uniform(20, 30) minutes",Dine-in customers occupy seats for a bounded stay duration.
+Routing after order/service,Bernoulli split,"P(dine-in)=0.94, P(takeaway)=0.06",Two mutually exclusive customer paths after ordering.
